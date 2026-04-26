@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anqiu Guanghong Catering Management Store - Software Development & Services</title>
+    <meta name="description" content="Professional software development and digital services provider">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Arial, sans-serif;
+        }
+
+        body {
+            line-height: 1.6;
+            color: #333;
+            background-color: #f8f9fa;
+        }
+
+        /* Header & Navigation */
+        header {
+            background-color: #2c3e50;
+            color: white;
+            padding: 1rem 0;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: bold;
+            padding: 0.5rem 0;
+        }
+
+        nav {
+            margin-top: 0.5rem;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 2rem;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: #3498db;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, #3498db, #2c3e50);
+            color: white;
+            padding: 4rem 0;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 2.2rem;
+            margin-bottom: 1rem;
+        }
+
+        .hero p {
+            font-size: 1.1rem;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        /* Content Sections */
+        .section {
+            padding: 3rem 0;
+            background: white;
+            margin-bottom: 1rem;
+            border-radius: 8px;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+        }
+
+        .section h2 {
+            color: #2c3e50;
+            font-size: 1.8rem;
+            margin-bottom: 1.5rem;
+            text-align: center;
+            position: relative;
+        }
+
+        .section h2::after {
+            content: '';
+            display: block;
+            width: 60px;
+            height: 3px;
+            background: #3498db;
+            margin: 0.8rem auto;
+        }
+
+        .section-content {
+            max-width: 1000px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+
+        .service-card {
+            padding: 1.5rem;
+            background: #f8f9fa;
+            border-radius: 8px;
+            border-left: 4px solid #3498db;
+        }
+
+        .service-card h3 {
+            color: #2c3e50;
+            margin-bottom: 1rem;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 2rem 0;
+            margin-top: 2rem;
+        }
+
+        footer p {
+            opacity: 0.9;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            nav ul {
+                gap: 1rem;
+            }
+            
+            .hero h1 {
+                font-size: 1.8rem;
+            }
+            
+            .services-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header Navigation -->
+    <header>
+        <div class="container">
+            <div class="logo">Anqiu Guanghong Catering Management Store</div>
+            <nav>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#services">Services</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container">
+            <h1>Anqiu Guanghong Catering Management Store</h1>
+            <p>Professional Software Development & Digital Services Provider</p>
+        </div>
+    </section>
+
+    <main class="container">
+        <!-- About Us Section -->
+        <section class="section" id="about">
+            <h2>About Our Company</h2>
+            <div class="section-content">
+                <p>Anqiu Guanghong Catering Management Store is a professional enterprise specializing in high-quality software development and comprehensive digital services. We focus on creating innovative, reliable, and user-centric software solutions to meet modern business and consumer needs.</p>
+                <br>
+                <p>Our core expertise lies in software design, development, implementation, and technical support services. We are committed to delivering exceptional digital products and services with professional standards and technical excellence.</p>
+            </div>
+        </section>
+
+        <!-- Services Section (Core Focus) -->
+        <section class="section" id="services">
+            <h2>Our Core Services</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <h3>Custom Software Development</h3>
+                    <p>Design and development of tailored software applications for various business requirements, including mobile applications, desktop software, and digital solutions.</p>
+                </div>
+                <div class="service-card">
+                    <h3>Software Implementation & Support</h3>
+                    <p>Professional deployment, integration, and ongoing technical support services for software products to ensure optimal performance and user experience.</p>
+                </div>
+                <div class="service-card">
+                    <h3>Digital Service Solutions</h3>
+                    <p>Comprehensive digital services centered around software technology, providing complete solutions for modern digital product development and management.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Company Overview Section -->
+        <section class="section">
+            <h2>Company Overview</h2>
+            <div class="section-content">
+                <p><strong>Company Name:</strong> Anqiu Guanghong Catering Management Store</p>
+                <br>
+                <p><strong>Business Focus:</strong> Software Development, Technical Services, Digital Solutions</p>
+                <br>
+                <p>We operate as a professional service provider dedicated to software development and related technical services, adhering to industry standards and best practices in all our digital offerings.</p>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Anqiu Guanghong Catering Management Store. All Rights Reserved.</p>
+            <p>Specialized in Software Development and Digital Services</p>
+        </div>
+    </footer>
+</body>
+</html>
